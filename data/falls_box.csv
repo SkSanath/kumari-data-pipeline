@@ -327,3 +327,5 @@ acquired_at,sensor,quality,why,valid_fraction,vv_db,vh_db,dark_frac,water_frac,n
 2026-11-25T05:26:37Z,s2,missing,only 0% of the box clear (cloud or shadow),0.0,,,,,,,,972,,sentinel-2a,S2A_MSIL2A_20261125T051231_N0513_R019_T43PGK_20261125T101209.SAFE,owner-pinned,2026-11-25T19:31:20Z
 2026-11-28T05:26:35Z,s2,missing,only 0% of the box clear (cloud or shadow),0.0,,,,,,,,972,,sentinel-2b,S2B_MSIL2A_20261128T051149_N0513_R019_T43PGK_20261128T085114.SAFE,owner-pinned,2026-11-28T17:43:47Z
 2026-12-03T05:26:32Z,s2,missing,only 41% of the box clear (cloud or shadow),0.409,,,,,,,,972,,sentinel-2c,S2C_MSIL2A_20261203T051201_N0513_R019_T43PGK_20261203T094557.SAFE,owner-pinned,2026-12-03T11:57:10Z
+2026-12-08T00:40:46Z,s1,ok,,1.0,-6.15,-12.87,0.0,,,,,972,165,sentinel-1d,S1D_IW_GRDH_1SDV_20261208T004046_20261208T004059_005806_00B2E5_F1AF_COG.SAFE,owner-pinned,2026-12-08T21:31:03Z
+2026-12-08T05:26:35Z,s2,missing,only 0% of the box clear (cloud or shadow),0.0,,,,,,,,972,,sentinel-2b,S2B_MSIL2A_20261208T051219_N0513_R019_T43PGK_20261208T084600.SAFE,owner-pinned,2026-12-08T21:31:04Z
